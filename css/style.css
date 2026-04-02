@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Fascinate&family=Lora:ital,wght@0,400..700;1,400..700&family=Vidaloka&display=swap');
+
+@import url("components/container.css");
+
+@import url("components/avatar.css");
+
+@import url("components/button.css");
+
+@import url("components/banner.css");
+
+@import url("components/card.css");
+
+body {
+  font-family: "Lora", serif;
+  font-size: 18px;
+  margin: 0px;
+  color: #FFF6F6;
+  background-color: #8CC7C4;
+
+}
+  
+
+h1, h2, h3 {
+	font-family: "Fascinate", system-ui;
+	font-weight: 400;
+	color: #FFF6F6;
+}
+
+a {
+	text-decoration: none;
+}
